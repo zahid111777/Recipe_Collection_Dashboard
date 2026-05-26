@@ -1,0 +1,30 @@
+{
+  "northern_hemisphere": {
+    "january": ["cabbage", "kale", "leeks", "parsnips", "turnips", "oranges", "grapefruit", "tangerines"],
+    "february": ["cabbage", "kale", "leeks", "parsnips", "turnips", "oranges", "grapefruit", "blood oranges"],
+    "march": ["asparagus", "broccoli", "lettuce", "peas", "spinach", "strawberries", "artichokes"],
+    "april": ["asparagus", "peas", "spinach", "strawberries", "spring onions", "radishes", "rhubarb"],
+    "may": ["asparagus", "strawberries", "cherries", "peas", "new potatoes", "zucchini", "lettuce"],
+    "june": ["strawberries", "cherries", "blueberries", "tomatoes", "zucchini", "corn", "peaches", "cucumbers"],
+    "july": ["tomatoes", "corn", "peaches", "blueberries", "watermelon", "bell peppers", "eggplant", "green beans"],
+    "august": ["tomatoes", "corn", "peaches", "plums", "figs", "bell peppers", "eggplant", "zucchini"],
+    "september": ["apples", "grapes", "pears", "pumpkin", "sweet potatoes", "broccoli", "cauliflower"],
+    "october": ["apples", "pumpkin", "sweet potatoes", "cranberries", "squash", "brussels sprouts", "beets"],
+    "november": ["cranberries", "squash", "sweet potatoes", "turnips", "pears", "brussels sprouts", "pomegranates"],
+    "december": ["oranges", "grapefruit", "tangerines", "pomegranates", "kale", "sweet potatoes", "cranberries"]
+  },
+  "southern_hemisphere": {
+    "january": ["tomatoes", "corn", "peaches", "watermelon", "bell peppers", "eggplant", "zucchini"],
+    "february": ["tomatoes", "corn", "figs", "grapes", "bell peppers", "eggplant", "plums"],
+    "march": ["apples", "grapes", "pears", "pumpkin", "sweet potatoes", "broccoli", "cauliflower"],
+    "april": ["apples", "pumpkin", "sweet potatoes", "squash", "brussels sprouts", "beets"],
+    "may": ["oranges", "grapefruit", "kale", "sweet potatoes", "cranberries", "leeks", "parsnips"],
+    "june": ["cabbage", "kale", "leeks", "parsnips", "turnips", "oranges", "grapefruit"],
+    "july": ["cabbage", "kale", "leeks", "parsnips", "turnips", "oranges", "blood oranges"],
+    "august": ["asparagus", "broccoli", "lettuce", "peas", "spinach", "artichokes"],
+    "september": ["asparagus", "peas", "spinach", "strawberries", "spring onions", "radishes"],
+    "october": ["asparagus", "strawberries", "cherries", "peas", "new potatoes", "zucchini"],
+    "november": ["strawberries", "cherries", "blueberries", "tomatoes", "zucchini", "corn", "peaches"],
+    "december": ["tomatoes", "corn", "peaches", "blueberries", "watermelon", "bell peppers", "eggplant"]
+  }
+}

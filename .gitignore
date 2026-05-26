@@ -1,0 +1,56 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Environment files (contain API keys & secrets)
+.env
+.env.*
+*.env
+backend/.env
+frontend/.env.local
+frontend/.env
+
+# API Keys & secrets (never commit these)
+# backend/.env contains: GROQ_API_KEY, OPENROUTER_API_KEY, OPENAI_API_KEY,
+#   GEMINI_API_KEY, SECRET_KEY, FERNET_KEY, ALGORITHM, DATABASE_URL
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+backend/recipe_dashboard.db
+
+# Build outputs
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Sensitive / private project docs
+code_explainer.md
+Recipe_Collection_Dashboard_Copilot_Prompt_Version2.md
+
+# Test artifacts
+backend/test_api.py
